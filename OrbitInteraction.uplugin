@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "Orbit Interaction",
+  "Description": "Camera-driven interaction component and Blueprint interface.",
+  "Category": "Gameplay",
+  "CreatedBy": "Orbit Studios",
+  "CanContainContent": false,
+  "Modules": [
+    { "Name": "OrbitInteraction", "Type": "Runtime", "LoadingPhase": "Default" }
+  ]
+}
